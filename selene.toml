@@ -1,0 +1,8 @@
+std = "roblox"
+
+[lints]
+# Catch real bugs without slowing down prototyping
+unused_variable = "warn"
+shadowing = "warn"
+empty_if = "warn"
+multiple_statements = "allow"

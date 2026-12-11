@@ -1,0 +1,6 @@
+# Run `rokit install` once to install pinned Roblox CLI versions.
+# Official source: https://github.com/rojo-rbx/rokit
+[tools]
+rojo = "rojo-rbx/rojo@7.7.1"
+selene = "Kampfkarren/selene@0.27.1"
+stylua = "JohnnyMorganz/StyLua@2.0.2"

@@ -1,0 +1,21 @@
+# Roblox & Build artifacts
+*.rbxl
+*.rbxlx
+*.rbxl.lock
+*.rbxlx.lock
+*.rbxm
+*.rbxmx
+
+# Local Harness Snapshots & Machine-Specific MCP Config
+.harness_snapshots/
+mcp_config.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/settings.json
